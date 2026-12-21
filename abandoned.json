@@ -14,29 +14,41 @@
   "afrux/top-posters-widget": {
     "replacement": "fof/top-posters-widget"
   },
+  "askvortsov/flarum-article-series": {},
+  "askvortsov/flarum-auth-sync": {},
+  "askvortsov/flarum-auto-moderator": {},
   "askvortsov/flarum-categories": {
     "replacement": "fof/categories"
   },
   "askvortsov/flarum-checklist": {
     "replacement": "fof/checklist"
   },
+  "askvortsov/flarum-copy-links": {},
   "askvortsov/flarum-discussion-templates": {
     "replacement": "fof/discussion-templates"
   },
+  "askvortsov/flarum-help-tags": {},
+  "askvortsov/flarum-markdown-tables": {},
   "askvortsov/flarum-moderator-warnings": {
     "replacement": "fof/moderator-warnings"
   },
   "askvortsov/flarum-pwa": {
     "replacement": "fof/pwa"
   },
+  "askvortsov/flarum-recalc-meta": {},
   "askvortsov/flarum-rich-text": {
     "replacement": "fof/rich-text"
   },
+  "askvortsov/flarum-saml": {},
+  "askvortsov/flarum-trust-levels": {},
   "blomstra/mark-unread": {
     "replacement": "fof/mark-unread"
   },
   "blomstra/spam-prevention": {
     "replacement": "fof/anti-spam"
+  },
+  "blomstra/turnstile": {
+    "replacement": "flectar/flarum-turnstile"
   },
   "blomstra/usercard-stats": {
     "replacement": "fof/usercard-stats"
@@ -81,16 +93,16 @@
     "replacement": "floxum/ad-units"
   },
   "dem13n/topic-starter-label": {
-    "replacement": "linkrobins/op"
+    "replacement": "kbexit/op"
   },
   "ernestdefoe/millwright": {
     "replacement": "flarum/extension-manager"
   },
   "ffans/clipboardjs": {
-    "replacement": "linkrobins/clipboard"
+    "replacement": "kbexit/clipboard"
   },
   "justoverclock/custom-html-widget": {
-    "replacement": "linkrobins/html-widget"
+    "replacement": "kbexit/html-widget"
   },
   "katosdev/signature": {
     "replacement": "fof/signature"
@@ -120,6 +132,6 @@
     "replacement": "fof/seo"
   },
   "ziiven/flarum-post-number": {
-    "replacement": "linkrobins/post-num"
+    "replacement": "clarkwinkelmann/flarum-ext-prominent-post-numbers"
   }
 }
