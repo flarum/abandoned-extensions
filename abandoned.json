@@ -83,6 +83,9 @@
   "dem13n/topic-starter-label": {
     "replacement": "linkrobins/op"
   },
+  "ernestdefoe/millwright": {
+    "replacement": "flarum/extension-manager"
+  },
   "ffans/clipboardjs": {
     "replacement": "linkrobins/clipboard"
   },
